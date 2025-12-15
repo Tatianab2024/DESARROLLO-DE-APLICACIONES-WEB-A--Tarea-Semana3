@@ -1,0 +1,214 @@
+Semana 3/
+│
+├── index.html
+├── styles.css
+└── assets/
+    ├── img/
+    │   └── imagen1.jpg
+    └── video/
+        └── video1.mp4
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Página web HTML5 - Semana 3">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML5 - Semana 3</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Desarrollo de Aplicaciones Web</h1>
+        <p><strong>HTML5</strong> y <em>estructura semántica</em></p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#contenido">Contenido</a></li>
+            <li><a href="#multimedia">Multimedia</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section id="contenido">
+            <h2>Contenido principal</h2>
+
+            <article>
+                <h3>¿Qué es HTML5?</h3>
+                <p>
+                    HTML5 es el lenguaje estándar para crear páginas web modernas.
+                    Permite una mejor <strong>organización del contenido</strong> y
+                    una estructura más <em>semántica</em>.
+                </p>
+            </article>
+
+            <article>
+                <h3>Listas en HTML</h3>
+
+                <p>Lista desordenada:</p>
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                </ul>
+
+                <p>Lista ordenada:</p>
+                <ol>
+                    <li>Estructura</li>
+                    <li>Diseño</li>
+                    <li>Interactividad</li>
+                </ol>
+            </article>
+        </section>
+
+        <section id="multimedia">
+            <h2>Multimedia</h2>
+
+            <h3>Imagen</h3>
+            <img src="assets/img/imagen1.jpg" alt="Ejemplo de imagen HTML5">
+
+            <h3>Video</h3>
+            <video controls width="400">
+                <source src="assets/video/video1.mp4" type="video/mp4">
+                Tu navegador no soporta video HTML5.
+            </video>
+        </section>
+
+        <section>
+            <h2>Tabla de tecnologías</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tecnología</th>
+                        <th>Uso</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>HTML5</td>
+                        <td>Estructura</td>
+                    </tr>
+                    <tr>
+                        <td>CSS3</td>
+                        <td>Diseño</td>
+                    </tr>
+                    <tr>
+                        <td>JavaScript</td>
+                        <td>Interactividad</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="contacto">
+            <h2>Formulario de contacto</h2>
+
+            <form>
+                <label>Nombre:</label><br>
+                <input type="text" name="nombre" required><br><br>
+
+                <label>Correo electrónico:</label><br>
+                <input type="email" name="correo" required><br><br>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2025 - Proyecto HTML5 Semana 3</p>
+        <p>
+            Visita 
+            <a href="https://developer.mozilla.org/es/" target="_blank">
+                MDN Web Docs
+            </a>
+        </p>
+    </footer>
+
+</body>
+</html>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #003366;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: #0059b3;
+    padding: 10px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+main {
+    padding: 20px;
+}
+
+h2 {
+    color: #003366;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table, th, td {
+    border: 1px solid #333;
+}
+
+th {
+    background-color: #ddd;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+
+form {
+    border: 1px solid #ccc;
+    padding: 15px;
+    width: 300px;
+    background-color: white;
+}
+
+button {
+    background-color: #003366;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    cursor: pointer;
+}
+
+footer {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
